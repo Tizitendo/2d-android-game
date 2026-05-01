@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: a85d329e529a75446a962b198139f50e
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - Player: {instanceID: 0}
+  - Map: {instanceID: 0}
+  - Grass: {fileID: 11400000, guid: d20c76c975b359546b390a7c2d5906ed, type: 2}
+  - Dirt: {fileID: 11400000, guid: 294bd4a5a2ef52944911c73d2cd36b71, type: 2}
+  - Stone: {fileID: 11400000, guid: eff69905333bf214683f6582900b0129, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
